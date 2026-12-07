@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f4">
+    <title>여행의 발견 | 대한민국 여행 정보</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../script/script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="여행의 발견 홈">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>여행의 발견</span>
+      </a>
+      <a class="top-link" href="#search-panel">여행지 찾기 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> KOREA TRAVEL GUIDE</p>
+          <h1>이번 여행은<br>어디로 떠나볼까요<span class="accent">?</span></h1>
+          <p class="hero-description">한국의 숨은 명소부터 꼭 가봐야 할 여행지까지,<br class="desktop-break"> 당신의 다음 여행을 찾아보세요.</p>
+          <a class="hero-cta" href="#search-panel">여행지 둘러보기 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" role="img" aria-label="한국의 푸른 산과 바다를 담은 풍경">
+          <div class="art-sun"></div>
+          <div class="art-cloud cloud-one"></div>
+          <div class="art-cloud cloud-two"></div>
+          <div class="mountain mountain-back"></div>
+          <div class="mountain mountain-front"></div>
+          <div class="art-sea"></div>
+          <span class="art-caption">오늘의 풍경, 한국</span>
+          <span class="art-stamp">GO<br>YOUR<br>WAY</span>
+        </div>
+        <div class="hero-index"><span>01</span> &nbsp; / &nbsp; TRAVEL IN KOREA</div>
+      </section>
+
+      <section class="search-section" id="search-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR PLACE</p>
+            <h2>어떤 여행을 찾고 있나요?</h2>
+          </div>
+          <p class="section-note">키워드만 검색하면 전국에서 찾아요.<br>지역과 시·군·구를 선택하면 해당 지역으로 좁혀집니다.</p>
+        </div>
+
+        <form class="search-form" id="search-form">
+          <label class="search-field">
+            <span class="field-label">여행 키워드</span>
+            <span class="input-wrap">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="keyword" name="keyword" type="search" placeholder="예: 수원화성, 해운대, 맛집" autocomplete="off">
+            </span>
+          </label>
+          <label class="select-field">
+            <span class="field-label">지역</span>
+            <select id="area" name="area">
+              <option value="">전국</option>
+              <option value="1">서울</option><option value="2">인천</option>
+              <option value="3">대전</option><option value="4">대구</option>
+              <option value="5">광주</option><option value="6">부산</option>
+              <option value="7">울산</option><option value="8">세종</option>
+              <option value="31">경기</option><option value="32">강원</option>
+              <option value="33">충북</option><option value="34">충남</option>
+              <option value="35">경북</option><option value="36">경남</option>
+              <option value="37">전북</option><option value="38">전남</option>
+              <option value="39">제주</option>
+            </select>
+          </label>
+          <label class="select-field">
+            <span class="field-label">시·군·구</span>
+            <select id="sigungu" name="sigungu" disabled>
+              <option value="">지역을 먼저 선택하세요</option>
+            </select>
+            <span class="field-hint" id="area-status" aria-live="polite"></span>
+          </label>
+          <label class="select-field category-field">
+            <span class="field-label">여행 테마</span>
+            <select id="category" name="category">
+              <option value="">모든 테마</option>
+              <option value="12">관광지</option><option value="14">문화시설</option>
+              <option value="15">축제·공연</option><option value="25">여행코스</option>
+              <option value="28">레포츠</option><option value="32">숙박</option>
+              <option value="38">쇼핑</option><option value="39">음식점</option>
+            </select>
+          </label>
+          <button class="search-button" type="submit">여행지 검색 <span aria-hidden="true">↗</span></button>
+        </form>
+
+        <div class="quick-tags" aria-label="추천 검색어">
+          <span>인기 검색</span>
+          <button type="button" data-keyword="제주도"># 제주도</button>
+          <button type="button" data-keyword="서울"># 서울</button>
+          <button type="button" data-keyword="바다"># 바다</button>
+          <button type="button" data-keyword="힐링"># 힐링</button>
+        </div>
+      </section>
+
+      <section class="results-section" aria-labelledby="results-title">
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">CURATED FOR YOU</p>
+            <h2 id="results-title">여행지를 검색해보세요<span class="accent">.</span></h2>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <div class="status-message" id="status-message" role="status">
+          <span class="status-icon" aria-hidden="true">✳</span>
+          <p>검색어와 지역을 선택하고<br>나만의 여행지를 찾아보세요.</p>
+        </div>
+        <div class="place-grid" id="place-grid"></div>
+        <button class="more-button" id="more-button" type="button" hidden>더 많은 여행지 보기 <span aria-hidden="true">↓</span></button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span><span>여행의 발견</span></a>
+      <p>자료 제공: 한국관광공사 국문 관광정보 서비스 · 인증키는 서버의 .env 파일에서 관리합니다.</p>
+      <p class="footer-copy">© TRAVEL IN KOREA</p>
+    </footer>
+
+  </body>
+</html>
